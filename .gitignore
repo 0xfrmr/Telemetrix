@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+*.egg-info/
+
+# Build artifacts / binaries
+firmware/sensor_sim
+firmware/sensor_sim_loop
+firmware/embedded_sim
+firmware/embedded_sensor
+*.exe
+*.out
+# Data & logs (do NOT commit large binary data)
+*.bin
+host/telemetry_log.csv
+telemetry_plot.png
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
