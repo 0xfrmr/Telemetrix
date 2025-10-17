@@ -1,9 +1,9 @@
-// firmware/sensor_sim_loop.c
+
 #include <stdio.h>
 #include <stdint.h>
 #include <string.h>
 #include <time.h>
-#include <unistd.h> // for sleep
+#include <unistd.h>
 
 #pragma pack(push,1)
 typedef struct {
